@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.cursor/
+*.egg-info/
+dist/
+build/
+document.pdf
